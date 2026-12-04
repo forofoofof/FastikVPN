@@ -1,6 +1,5 @@
 package com.example.vpn.domain.repository
 
-
 import com.example.vpn.core.model.ThemeMode
 import kotlinx.coroutines.flow.Flow
 

@@ -6,4 +6,56 @@
     <string name="theme_dark">Тёмная</string>
     <string name="theme_light">Светлая</string>
     <string name="theme_system">Системная</string>
+
+    <!-- Подписи вкладок нижнего меню -->
+    <string name="tab_home">Главная</string>
+    <string name="tab_login">Вход</string>
+    <string name="tab_settings">Настройки</string>
+
+    <!-- Тексты экранов-заглушек, потом заменим настоящими -->
+    <string name="stub_home">Главный экран</string>
+    <string name="stub_login">Экран входа</string>
+    <string name="stub_settings">Экран настроек</string>
+
+    <!-- Подписи под кнопкой подключения -->
+    <string name="status_disconnected">Отключено</string>
+    <string name="status_connecting">Подключение…</string>
+    <string name="status_connected">Подключено</string>
+
+    <!-- Карточка с IP-адресом -->
+    <string name="ip_label">Ваш IP:</string>
+    <!-- %1$d - сюда подставится число, например 42 -->
+    <string name="ping_value">Пинг: %1$d мс</string>
+    <string name="ping_unknown">Пинг: —</string>
+
+    <!-- Подпись кнопки для программ чтения с экрана -->
+    <string name="cd_connect_button">Кнопка подключения VPN</string>
+
+    <!-- Состояния загрузки IP -->
+    <string name="ip_loading">определяем…</string>
+    <string name="ip_error">не удалось определить</string>
+
+    <!-- Пока идёт измерение пинга -->
+    <string name="ping_loading">Пинг: …</string>
+
+    <!-- Подпись значка обновления пинга для программ чтения с экрана -->
+    <string name="cd_refresh_ping">Обновить пинг</string>
+
+    <!-- Уведомление VPN -->
+    <string name="vpn_channel_name">Состояние VPN</string>
+    <string name="vpn_notification_title">FastikVPN</string>
+    <string name="vpn_notification_text">VPN-туннель включён</string>
+    <string name="vpn_notification_stop">Отключить</string>
+
+    <!-- Сообщения об ошибках VPN -->
+    <string name="error_invalid_link">Не задана или неверна ссылка сервера</string>
+    <string name="error_tunnel">Не удалось создать защищённое соединение. Проверьте разрешение VPN</string>
+    <string name="error_core">Не удалось запустить ядро. Проверьте параметры сервера</string>
+    <string name="error_server_unreachable">Сервер не отвечает. Проверьте интернет и параметры сервера</string>
+    <string name="error_unknown">Не удалось подключиться</string>
+
+    <!-- Статистика сессии. %1$s и %2$s заменяются на готовые строки вроде "1,5 МБ/с" -->
+    <string name="session_speed">↓ %1$s   ↑ %2$s</string>
+    <string name="session_total">Всего: ↓ %1$s   ↑ %2$s</string>
+
 </resources>

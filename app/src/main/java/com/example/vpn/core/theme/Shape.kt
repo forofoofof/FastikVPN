@@ -1,6 +1,5 @@
 package com.example.vpn.core.theme
 
-
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Shapes
 import com.example.vpn.core.constants.Dimens

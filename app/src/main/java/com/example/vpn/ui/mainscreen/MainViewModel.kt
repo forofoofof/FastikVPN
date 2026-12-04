@@ -1,4 +1,5 @@
 package com.example.vpn.ui.mainscreen
+
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.vpn.core.model.ThemeMode
